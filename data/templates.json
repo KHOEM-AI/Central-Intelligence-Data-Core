@@ -1854,7 +1854,7 @@
       "run": "go mod tidy && go run .",
       "build": "go mod tidy && go build -o app .",
       "test": "go mod tidy && go test ./...",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     }
