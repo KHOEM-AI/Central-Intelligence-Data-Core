@@ -1504,7 +1504,7 @@
         "index.php",
         "test.php"
       ],
-      "run": "php -S 127.0.0.1:8000 index.php",
+      "run": "php -d opcache.enable=0 -S 127.0.0.1:8000 index.php",
       "build": null,
       "test": "php test.php",
       "verification_status": "verified",
