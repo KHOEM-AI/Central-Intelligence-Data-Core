@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Blocks .env/key files and private-key contents from being committed.
+bad=0
+while IFS= read -r f; do
+  case "$f" in
+    .env|*/.env|*.pem|*.key) echo "blocked file: $f"; bad=1 ;;
+  esac
+  if git show ":$f" 2>/dev/null | grep -qE 'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY'; then
+    echo "private key content in: $f"; bad=1
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACM)
+exit $bad

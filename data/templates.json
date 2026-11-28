@@ -1857,6 +1857,68 @@
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "automation-backup-tar",
+      "name": "Backup script with retention (tar)",
+      "category": "automation",
+      "languages": [
+        "bash"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "backup.sh",
+        "test.sh"
+      ],
+      "run": "bash backup.sh ~/my-src ~/backups",
+      "build": null,
+      "test": "bash test.sh",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "automation-git-hooks",
+      "name": "Git pre-commit hook (block secrets)",
+      "category": "automation",
+      "languages": [
+        "bash"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "install-hooks.sh",
+        "hooks/pre-commit",
+        "test.sh"
+      ],
+      "run": "bash install-hooks.sh .",
+      "build": null,
+      "test": "bash test.sh",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "automation-healthcheck",
+      "name": "HTTP health-check script (curl)",
+      "category": "automation",
+      "languages": [
+        "bash"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "check.sh",
+        "targets.txt",
+        "test.sh"
+      ],
+      "run": "bash check.sh targets.txt",
+      "build": null,
+      "test": "bash test.sh",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."

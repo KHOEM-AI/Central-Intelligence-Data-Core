@@ -1,0 +1,3 @@
+# name url
+khoem-ai http://127.0.0.1:8787/api/health
+cidc http://127.0.0.1:8800/api/health
