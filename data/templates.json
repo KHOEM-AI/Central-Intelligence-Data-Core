@@ -1445,7 +1445,7 @@
       "run": "make && ./app",
       "build": "make",
       "test": "make test",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1467,7 +1467,7 @@
       "run": "make && ./app",
       "build": "make",
       "test": "make test",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1507,7 +1507,7 @@
       "run": "php -S 127.0.0.1:8000 index.php",
       "build": null,
       "test": "php test.php",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
