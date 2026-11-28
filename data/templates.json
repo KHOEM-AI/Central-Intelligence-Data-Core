@@ -1690,7 +1690,7 @@
       "run": "runghc Main.hs",
       "build": "ghc -O0 Main.hs -o app",
       "test": "runghc Test.hs",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1729,7 +1729,7 @@
       "run": "nim r main.nim",
       "build": "nim c -o:app main.nim",
       "test": "nim r test.nim",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     }
