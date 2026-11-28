@@ -1732,6 +1732,68 @@
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-kotlin",
+      "name": "CLI tool (Kotlin)",
+      "category": "cli",
+      "languages": [
+        "kotlin"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "Main.kt"
+      ],
+      "run": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+      "build": "kotlinc Main.kt -include-runtime -d app.jar",
+      "test": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "api-node-fastify",
+      "name": "REST API (Node.js + Fastify)",
+      "category": "api",
+      "languages": [
+        "javascript"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "package.json",
+        "server.js",
+        "server.test.js"
+      ],
+      "run": "node server.js",
+      "build": "npm install",
+      "test": "node --test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "db-sqlite-python-crud",
+      "name": "SQLite CRUD (Python)",
+      "category": "database",
+      "languages": [
+        "python",
+        "sql"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "schema.sql",
+        "app.py",
+        "test_app.py"
+      ],
+      "run": "python3 app.py",
+      "build": null,
+      "test": "python3 -m unittest -v",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."
