@@ -1794,6 +1794,69 @@
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "lib-go-module",
+      "name": "Go library module",
+      "category": "library",
+      "languages": [
+        "go"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "go.mod",
+        "mylib.go",
+        "mylib_test.go"
+      ],
+      "run": null,
+      "build": "go build ./...",
+      "test": "go test ./...",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "lib-rust-crate",
+      "name": "Rust library crate",
+      "category": "library",
+      "languages": [
+        "rust"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "Cargo.toml",
+        "src/lib.rs"
+      ],
+      "run": null,
+      "build": "cargo build",
+      "test": "cargo test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "api-go-chi",
+      "name": "REST API (Go + chi)",
+      "category": "api",
+      "languages": [
+        "go"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "go.mod",
+        "server.go",
+        "main.go",
+        "server_test.go"
+      ],
+      "run": "go mod tidy && go run .",
+      "build": "go mod tidy && go build -o app .",
+      "test": "go mod tidy && go test ./...",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."
