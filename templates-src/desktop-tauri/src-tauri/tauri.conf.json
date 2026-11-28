@@ -1,0 +1,17 @@
+{
+  "build": {
+    "devPath": "../ui",
+    "distDir": "../ui"
+  },
+  "package": {
+    "productName": "__TITLE__",
+    "version": "0.1.0"
+  },
+  "tauri": {
+    "bundle": {
+      "identifier": "com.example.app",
+      "icon": []
+    },
+    "windows": [{ "title": "__TITLE__", "width": 900, "height": 600 }]
+  }
+}

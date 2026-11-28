@@ -1389,5 +1389,5 @@
       "version": "0.1.0"
     }
   ],
-  "note": "Descriptors only (structure + commands). No source code bundled. Commands are unverified (draft) until a human runs them."
+  "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."
 }

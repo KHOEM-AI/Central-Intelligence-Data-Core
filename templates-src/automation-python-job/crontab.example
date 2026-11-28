@@ -1,0 +1,2 @@
+# m h dom mon dow  command   (install with: crontab crontab.example)
+*/15 * * * * cd /path/to/__NAME__ && /usr/bin/python3 job.py >> job.log 2>&1

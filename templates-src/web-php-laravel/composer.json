@@ -1,0 +1,18 @@
+{
+  "name": "khoem/__NAME__",
+  "type": "project",
+  "description": "__TITLE__",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^11.0"
+  },
+  "autoload": {
+    "psr-4": { "App\\": "app/" }
+  },
+  "scripts": {
+    "post-autoload-dump": ["Illuminate\\Foundation\\ComposerScripts::postAutoloadDump"]
+  },
+  "config": { "optimize-autoloader": true, "sort-packages": true },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

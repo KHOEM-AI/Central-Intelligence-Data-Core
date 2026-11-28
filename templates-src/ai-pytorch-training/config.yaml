@@ -1,0 +1,8 @@
+seed: 42
+epochs: 5
+batch_size: 32
+learning_rate: 0.01
+samples: 512
+input_dim: 8
+hidden_dim: 16
+num_classes: 2

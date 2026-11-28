@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "__TITLE__",
+    "slug": "__NAME__",
+    "version": "0.1.0",
+    "scheme": "__NAME__",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}

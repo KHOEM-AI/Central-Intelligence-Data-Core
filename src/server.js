@@ -7,6 +7,7 @@ const LOGS = path.join(__dirname, "..", "logs");
 const PORT = process.env.PORT || 3000;
 const TOKEN = process.env.CIDC_TOKEN; // required
 const VERSION = require("../package.json").version;
+const { scaffold, sourceIds } = require("./scaffold");
 if (!TOKEN) { console.error("Set CIDC_TOKEN first: export CIDC_TOKEN=your-secret"); process.exit(1); }
 fs.mkdirSync(LOGS, { recursive: true });
 
@@ -48,11 +49,23 @@ http.createServer(async (req, res) => {
       if (url === "/api/cidc/templates") return send(req, res, 200, load("templates.json"));
       const regKey = url.slice(10);
       if (url.startsWith("/api/cidc/") && Object.prototype.hasOwnProperty.call(REGISTRIES, regKey) && fs.existsSync(path.join(DATA, REGISTRIES[regKey]))) return send(req, res, 200, load(REGISTRIES[regKey]));
+      if (url === "/api/cidc/template-sources") return send(req, res, 200, { items: sourceIds() });
       if (url === "/api/cidc/version") return send(req, res, 200, { version: VERSION });
       if (url === "/api/cidc/statistics") {
         const c = collections(); const out = {};
         for (const k in c) out[k] = c[k].length;
         return send(req, res, 200, out);
+      }
+    } else if (req.method === "POST" && url === "/api/cidc/scaffold") {
+      // Read-only: returns rendered template files as JSON. Nothing is written on the server.
+      const b = await readBody(req);
+      const t = collections().templates.find((i) => i.template_id === b.template_id);
+      if (!t) return send(req, res, 400, { error: "unknown template_id" });
+      try {
+        const out = scaffold(t.template_id, b.name);
+        return send(req, res, 200, { ...out, run: t.run, build: t.build, test: t.test, scaffold: t.scaffold, verification_status: t.verification_status });
+      } catch (e) {
+        return send(req, res, e.code ? 400 : 500, { error: e.code || "server_error" });
       }
     } else if (req.method === "POST" && (url === "/api/cidc/search" || url === "/api/cidc/retrieve")) {
       const b = await readBody(req); const c = collections();

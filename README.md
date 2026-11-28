@@ -21,3 +21,13 @@ Token ទុកក្នុង `~/.cidc_env` (មិន push): `export CIDC_TOKE
 
 ## Search filters
 `POST /api/cidc/search` body: `collection` (required), `query`, `verification_status`, `language`, `domain`, `category`, `kind`, and optional `limit` (max 500) + `offset`. `count` is always the total before paging.
+
+## Code Templates (templates-src/)
+ឯកសារកូដគំរូពិតប្រាកដ ៥៩ គំរូ (web, api, mobile, desktop, cli, library, ai-ml, data, iot, game, blockchain, database, devops, automation, security)។ ស្ថានភាព = `draft` រហូតដល់មនុស្សសាកល្បងផ្ទាល់។
+
+- បង្កើតគម្រោងក្នុង Termux (មិនបាច់ nano)៖ `npm run scaffold -- new web-static my-site ~/my-site`
+- បញ្ជី៖ `npm run scaffold -- list [category]` · មើលលម្អិត៖ `npm run scaffold -- show <template_id>`
+- AI/UI ទាញតាម Gateway៖ `POST /api/cidc/scaffold` body `{"template_id":"web-static","name":"my-site"}` ត្រឡប់ `files[{path,content,executable}]` + `run/build/test`
+- `GET /api/cidc/template-sources` បញ្ជី template ដែលមានកូដ
+
+សូមមើល `docs/TEMPLATES.md`។
