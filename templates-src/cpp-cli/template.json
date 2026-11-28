@@ -1,1 +1,0 @@
-{"id":"cpp-cli","category":"cli","language":"C++","status":"draft","run":"make && ./app","build":"make","test":"make test"}

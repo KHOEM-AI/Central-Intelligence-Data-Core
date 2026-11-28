@@ -1,1 +1,0 @@
-{"id":"go-cli","category":"cli","language":"Go","status":"draft","run":"go run .","build":"go build -o app .","test":"go test ./..."}

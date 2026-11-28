@@ -1387,6 +1387,291 @@
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-java",
+      "name": "CLI tool (Java)",
+      "category": "cli",
+      "languages": [
+        "java"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "Main.java"
+      ],
+      "run": "javac Main.java && java Main",
+      "build": "javac Main.java",
+      "test": "java -ea Main",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-csharp",
+      "name": "CLI tool (C#)",
+      "category": "cli",
+      "languages": [
+        "csharp"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "app.csproj",
+        "Program.cs"
+      ],
+      "run": "dotnet run",
+      "build": "dotnet build",
+      "test": null,
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-c",
+      "name": "CLI tool (C)",
+      "category": "cli",
+      "languages": [
+        "c"
+      ],
+      "stack": [
+        "make"
+      ],
+      "scaffold": null,
+      "files": [
+        "main.c",
+        "Makefile"
+      ],
+      "run": "make && ./app",
+      "build": "make",
+      "test": "make test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-cpp",
+      "name": "CLI tool (C++)",
+      "category": "cli",
+      "languages": [
+        "cpp"
+      ],
+      "stack": [
+        "make"
+      ],
+      "scaffold": null,
+      "files": [
+        "main.cpp",
+        "Makefile"
+      ],
+      "run": "make && ./app",
+      "build": "make",
+      "test": "make test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-ruby",
+      "name": "CLI tool (Ruby)",
+      "category": "cli",
+      "languages": [
+        "ruby"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "app.rb",
+        "test_app.rb"
+      ],
+      "run": "ruby app.rb",
+      "build": null,
+      "test": "ruby test_app.rb",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "api-php",
+      "name": "API (PHP built-in server)",
+      "category": "api",
+      "languages": [
+        "php"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "index.php",
+        "test.php"
+      ],
+      "run": "php -S 127.0.0.1:8000 index.php",
+      "build": null,
+      "test": "php test.php",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-lua",
+      "name": "CLI tool (Lua)",
+      "category": "cli",
+      "languages": [
+        "lua"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.lua",
+        "test.lua"
+      ],
+      "run": "lua main.lua",
+      "build": null,
+      "test": "lua test.lua",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-dart",
+      "name": "CLI tool (Dart)",
+      "category": "cli",
+      "languages": [
+        "dart"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "pubspec.yaml",
+        "bin/main.dart",
+        "test/greet_test.dart"
+      ],
+      "run": "dart run bin/main.dart",
+      "build": "dart compile exe bin/main.dart -o app",
+      "test": "dart test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-zig",
+      "name": "CLI tool (Zig)",
+      "category": "cli",
+      "languages": [
+        "zig"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.zig"
+      ],
+      "run": "zig run main.zig",
+      "build": "zig build-exe main.zig",
+      "test": "zig test main.zig",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-swift",
+      "name": "CLI tool (Swift)",
+      "category": "cli",
+      "languages": [
+        "swift"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "Package.swift",
+        "Sources/main.swift"
+      ],
+      "run": "swift run",
+      "build": "swift build",
+      "test": "swift build",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-elixir",
+      "name": "CLI tool (Elixir)",
+      "category": "cli",
+      "languages": [
+        "elixir"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "mix.exs",
+        "lib/app.ex",
+        "test/test_helper.exs",
+        "test/app_test.exs"
+      ],
+      "run": "mix run -e 'IO.puts(App.greet(\"KHOEM\"))'",
+      "build": "mix compile",
+      "test": "mix test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-perl",
+      "name": "CLI tool (Perl)",
+      "category": "cli",
+      "languages": [
+        "perl"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.pl",
+        "test.pl"
+      ],
+      "run": "perl main.pl",
+      "build": null,
+      "test": "perl test.pl",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "data-julia-script",
+      "name": "Data script (Julia)",
+      "category": "data",
+      "languages": [
+        "julia"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.jl",
+        "test.jl"
+      ],
+      "run": "julia main.jl",
+      "build": null,
+      "test": "julia test.jl",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "data-r-script",
+      "name": "Data script (R)",
+      "category": "data",
+      "languages": [
+        "r"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.R",
+        "test.R"
+      ],
+      "run": "Rscript main.R",
+      "build": null,
+      "test": "Rscript test.R",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."

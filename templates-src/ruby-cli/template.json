@@ -1,1 +1,0 @@
-{"id":"ruby-cli","category":"cli","language":"Ruby","status":"draft","run":"ruby app.rb","build":"","test":"ruby test_app.rb"}
