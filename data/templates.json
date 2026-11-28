@@ -1812,7 +1812,7 @@
       "run": null,
       "build": "go build ./...",
       "test": "go test ./...",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1832,7 +1832,7 @@
       "run": null,
       "build": "cargo build",
       "test": "cargo test",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
