@@ -1527,7 +1527,7 @@
       "run": "lua main.lua",
       "build": null,
       "test": "lua test.lua",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
