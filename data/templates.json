@@ -1606,10 +1606,10 @@
         "test/test_helper.exs",
         "test/app_test.exs"
       ],
-      "run": "mix run -e 'IO.puts(App.greet(\"KHOEM\"))'",
-      "build": "mix compile",
-      "test": "mix test",
-      "verification_status": "draft",
+      "run": "MIX_OS_CONCURRENCY_LOCK=0 mix run -e 'IO.puts(App.greet(\"KHOEM\"))'",
+      "build": "MIX_OS_CONCURRENCY_LOCK=0 mix compile",
+      "test": "MIX_OS_CONCURRENCY_LOCK=0 mix test",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
