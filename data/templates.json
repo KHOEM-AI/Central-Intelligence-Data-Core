@@ -1672,6 +1672,66 @@
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-haskell",
+      "name": "CLI tool (Haskell)",
+      "category": "cli",
+      "languages": [
+        "haskell"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "Greet.hs",
+        "Main.hs",
+        "Test.hs"
+      ],
+      "run": "runghc Main.hs",
+      "build": "ghc -O0 Main.hs -o app",
+      "test": "runghc Test.hs",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-ocaml",
+      "name": "CLI tool (OCaml)",
+      "category": "cli",
+      "languages": [
+        "ocaml"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.ml"
+      ],
+      "run": "ocaml main.ml",
+      "build": "ocamlopt -o app main.ml",
+      "test": "ocaml main.ml",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "cli-nim",
+      "name": "CLI tool (Nim)",
+      "category": "cli",
+      "languages": [
+        "nim"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "main.nim",
+        "test.nim"
+      ],
+      "run": "nim r main.nim",
+      "build": "nim c -o:app main.nim",
+      "test": "nim r test.nim",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."
