@@ -1919,6 +1919,47 @@
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
+    },
+    {
+      "template_id": "db-redis-shell",
+      "name": "Redis basics (redis-cli script)",
+      "category": "database",
+      "languages": [
+        "bash"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "demo.sh",
+        "test.sh"
+      ],
+      "run": "bash demo.sh",
+      "build": null,
+      "test": "bash test.sh",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
+    },
+    {
+      "template_id": "db-redis-node",
+      "name": "Redis client (Node.js)",
+      "category": "database",
+      "languages": [
+        "javascript"
+      ],
+      "stack": [],
+      "scaffold": null,
+      "files": [
+        "package.json",
+        "app.js",
+        "app.test.js"
+      ],
+      "run": "node app.js",
+      "build": "npm install",
+      "test": "node --test",
+      "verification_status": "draft",
+      "trust_level": "unrated",
+      "version": "0.1.0"
     }
   ],
   "note": "Descriptors (structure + commands). Starter source for every template is in templates-src/<template_id>/ with placeholders __NAME__, __SNAKE__, __TITLE__, __PASCAL__. All draft until a human runs them."
