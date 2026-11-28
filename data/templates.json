@@ -1748,7 +1748,7 @@
       "run": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
       "build": "kotlinc Main.kt -include-runtime -d app.jar",
       "test": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1769,7 +1769,7 @@
       "run": "node server.js",
       "build": "npm install",
       "test": "node --test",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1791,7 +1791,7 @@
       "run": "python3 app.py",
       "build": null,
       "test": "python3 -m unittest -v",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     }
