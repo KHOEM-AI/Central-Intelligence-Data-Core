@@ -1874,7 +1874,7 @@
       "run": "bash backup.sh ~/my-src ~/backups",
       "build": null,
       "test": "bash test.sh",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1895,7 +1895,7 @@
       "run": "bash install-hooks.sh .",
       "build": null,
       "test": "bash test.sh",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1916,7 +1916,7 @@
       "run": "bash check.sh targets.txt",
       "build": null,
       "test": "bash test.sh",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     }
