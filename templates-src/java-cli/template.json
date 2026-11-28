@@ -1,0 +1,1 @@
+{"id":"java-cli","category":"cli","language":"Java","status":"draft","run":"javac Main.java && java Main","build":"javac Main.java","test":"java -ea Main"}

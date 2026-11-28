@@ -1,0 +1,1 @@
+{"id":"csharp-cli","category":"cli","language":"C#","status":"draft","run":"dotnet run","build":"dotnet build","test":"dotnet build"}

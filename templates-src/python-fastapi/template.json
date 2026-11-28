@@ -1,0 +1,1 @@
+{"id":"python-fastapi","category":"api","language":"Python","status":"draft","run":"uvicorn main:app --host 127.0.0.1 --port 8000","build":"pip install -r requirements.txt","test":"pytest"}
