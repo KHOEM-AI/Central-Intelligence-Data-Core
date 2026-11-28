@@ -1936,7 +1936,7 @@
       "run": "bash demo.sh",
       "build": null,
       "test": "bash test.sh",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1957,7 +1957,7 @@
       "run": "node app.js",
       "build": "npm install",
       "test": "node --test",
-      "verification_status": "draft",
+      "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     }
