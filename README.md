@@ -23,8 +23,8 @@ Token ទុកក្នុង `~/.cidc_env` (មិន push): `export CIDC_TOKE
 `POST /api/cidc/search` body: `collection` (required), `query`, `verification_status`, `language`, `domain`, `category`, `kind`, and optional `limit` (max 500) + `offset`. `count` is always the total before paging.
 
 ## Code Templates (templates-src/)
-ឯកសារកូដគំរូពិតប្រាកដ ៨៧ គំរូ (web, api, mobile, desktop, cli, library, ai-ml, data, iot, game, blockchain, database, devops, automation, security)។ ស្ថានភាពនៃ Template នីមួយៗ ត្រូវបានកំណត់ជា `verified` ឬ `draft` តាមលទ្ធផលនៃការសាកល្បង។
-គំរូដែលបាន build/run លើ Termux ពិតប្រាកដ ត្រូវបានកំណត់ `verified` (សរុប ២១ នៅពេលនេះ)។ ដែលនៅសល់ជា `draft`។
+ឯកសារកូដគំរូពិតប្រាកដ (web, api, mobile, desktop, cli, library, ai-ml, data, iot, game, blockchain, database, devops, automation, security)។ ស្ថានភាពនៃ Template នីមួយៗ ត្រូវបានកំណត់ជា `verified` ឬ `draft` តាមលទ្ធផលនៃការសាកល្បង។
+គំរូដែលបាន build/run លើ Termux ពិតប្រាកដ ត្រូវបានកំណត់ `verified` (ពិនិត្យចំនួនដោយ `npm run scaffold -- list`)។ ដែលនៅសល់ជា `draft`។
 
 - បង្កើតគម្រោងក្នុង Termux (មិនបាច់ nano)៖ `npm run scaffold -- new web-static my-site ~/my-site`
 - បញ្ជី៖ `npm run scaffold -- list [category]` · មើលលម្អិត៖ `npm run scaffold -- show <template_id>`

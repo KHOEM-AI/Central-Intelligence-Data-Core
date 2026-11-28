@@ -16,4 +16,4 @@ Everything in data/ is `draft` until verified by a human. Nothing is auto-verifi
 - [~] `templates-src/<template_id>/` មានកូដគំរូសម្រាប់ទាំង ៥៩ templates (draft)។
 - [~] `POST /api/cidc/scaffold` (read-only) + `scripts/scaffold.js` (CLI) + `scripts/termux-setup.sh`។
 - [~] `npm run validate` ពិនិត្យថា template ទាំងអស់មានកូដ និង placeholder ត្រឹមត្រូវ។
-- [ ] មនុស្សត្រូវ build/run template នីមួយៗ មុនប្ដូរ status ទៅ `verified` (មិនទាន់ធ្វើ)។
+- [ ] មនុស្សត្រូវ build/run template នីមួយៗ មុនប្ដូរ status ទៅ `verified` (ធ្វើបានមួយផ្នែក៖ គំរូដែលសាកល្បងរួចជា `verified` ហើយដែលនៅសល់នៅ `draft`)។

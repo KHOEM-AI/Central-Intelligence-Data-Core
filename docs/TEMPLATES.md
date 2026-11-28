@@ -26,4 +26,4 @@ Response: `{template_id, name, files:[{path, content, executable}], run, build, 
 ## Notes
 - `mobile-flutter`: `android/` and `ios/` come from `flutter create .` (see its README).
 - `mobile-ios-swiftui`: `.xcodeproj` comes from `xcodegen generate` using `project.yml`.
-- Everything stays `draft`: no template is auto-verified.
+- No template is auto-verified: `verified` is set by hand only after a human builds/runs it (e.g. on Termux); the rest stay `draft`.
