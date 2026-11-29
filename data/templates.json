@@ -1390,7 +1390,7 @@
     },
     {
       "template_id": "cli-java",
-      "name": "CLI tool (Java)",
+      "name": "CLI tool: wcl (Java)",
       "category": "cli",
       "languages": [
         "java"
@@ -1398,11 +1398,15 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "Main.java"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "Wcl.java",
+        "test.sh"
       ],
-      "run": "javac Main.java && java Main",
-      "build": "javac Main.java",
-      "test": "java -ea Main",
+      "run": "javac Wcl.java && java Wcl README.md",
+      "build": "javac Wcl.java",
+      "test": "make test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1475,7 +1479,7 @@
     },
     {
       "template_id": "cli-ruby",
-      "name": "CLI tool (Ruby)",
+      "name": "CLI tool: wcl (Ruby)",
       "category": "cli",
       "languages": [
         "ruby"
@@ -1483,12 +1487,13 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "app.rb",
-        "test_app.rb"
+        "README.md",
+        "test.sh",
+        "wcl.rb"
       ],
-      "run": "ruby app.rb",
+      "run": "ruby wcl.rb README.md",
       "build": null,
-      "test": "ruby test_app.rb",
+      "test": "RUN=\"ruby wcl.rb\" bash test.sh",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1515,7 +1520,7 @@
     },
     {
       "template_id": "cli-lua",
-      "name": "CLI tool (Lua)",
+      "name": "CLI tool: wcl (Lua)",
       "category": "cli",
       "languages": [
         "lua"
@@ -1523,12 +1528,13 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "main.lua",
-        "test.lua"
+        "README.md",
+        "test.sh",
+        "wcl.lua"
       ],
-      "run": "lua main.lua",
+      "run": "lua wcl.lua README.md",
       "build": null,
-      "test": "lua test.lua",
+      "test": "RUN=\"lua wcl.lua\" bash test.sh",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1678,7 +1684,7 @@
     },
     {
       "template_id": "cli-haskell",
-      "name": "CLI tool (Haskell)",
+      "name": "CLI tool: wcl (Haskell)",
       "category": "cli",
       "languages": [
         "haskell"
@@ -1686,13 +1692,15 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "Greet.hs",
-        "Main.hs",
-        "Test.hs"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "Wcl.hs",
+        "test.sh"
       ],
-      "run": "runghc Main.hs",
-      "build": "ghc -O0 Main.hs -o app",
-      "test": "runghc Test.hs",
+      "run": "make && ./app README.md",
+      "build": "make",
+      "test": "make test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1718,7 +1726,7 @@
     },
     {
       "template_id": "cli-nim",
-      "name": "CLI tool (Nim)",
+      "name": "CLI tool: wcl (Nim)",
       "category": "cli",
       "languages": [
         "nim"
@@ -1726,19 +1734,22 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "main.nim",
-        "test.nim"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "test.sh",
+        "wcl.nim"
       ],
-      "run": "nim r main.nim",
-      "build": "nim c -o:app main.nim",
-      "test": "nim r test.nim",
+      "run": "make && ./app README.md",
+      "build": "make",
+      "test": "make test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
     {
       "template_id": "cli-kotlin",
-      "name": "CLI tool (Kotlin)",
+      "name": "CLI tool: wcl (Kotlin)",
       "category": "cli",
       "languages": [
         "kotlin"
@@ -1746,11 +1757,15 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "Main.kt"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "Wcl.kt",
+        "test.sh"
       ],
-      "run": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
-      "build": "kotlinc Main.kt -include-runtime -d app.jar",
-      "test": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+      "run": "make && java -jar app.jar README.md",
+      "build": "make",
+      "test": "make test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
