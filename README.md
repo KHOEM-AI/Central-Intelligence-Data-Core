@@ -68,3 +68,31 @@ Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅ�
     curl -s -X POST http://127.0.0.1:8800/api/cidc/search \
       -H "Authorization: Bearer $CIDC_TOKEN" -H "Content-Type: application/json" \
       -d '{"collection":"languages","query":"python","limit":5}'
+
+<!-- ai-ports -->
+## Ports (កុំឱ្យជាន់គ្នា)
+សេវាទាំងអស់រត់ព្រមគ្នាដោយ `ai` ដូច្នេះមិនអាចប្រើលេខ port ដូចគ្នាបានទេ។ ប្រភពពិតគឺ `~/KSV/ai.sh`។
+
+| Port | សេវា | Repo |
+|---|---|---|
+| 3000 | KSV API | KSV/khoem-now |
+| 3100 | EI-T API | EI-T |
+| 4000 | KSV gateway | KSV/gateway |
+| 5001 | KI API | KI |
+| 5173 | KSV UI | KSV/khoem-now |
+| 5175 | AI UI | ai-project/AI |
+| 5176 | MI-K 3D | MI-K-VISION-3D |
+| 5177 | VTH vault (`/VTH/`) | VTH/khoem-now |
+| 5180 | CAI scan | CAI |
+| 5181 | CAI share | CAI |
+| 5190 | CIDC UI | Central-Intelligence-Data-Core |
+| 8088 | KHOEM-AI database (debug) | KSV |
+| 8787 | AI backend | ai-project/AI |
+| 8790 | KHOEM_AI API | KHOEM_AI |
+| 8799 | IQ-AI media | IQ-AI |
+| 8800 | CIDC API | Central-Intelligence-Data-Core |
+| 9300 | phone torch | KSV/gateway |
+| 9301 | phone bridge | KSV/gateway |
+| 27017 | KHOEM-AI database | KSV |
+
+ច្បាប់ port ថ្មី៖ ជ្រើសលេខដែលមិនមានក្នុងតារាង ដាក់ `--strictPort` ឱ្យ Vite ឈប់ជំនួសឱ្យលោតទៅលេខផ្សេងដោយស្ងាត់ៗ ហើយបន្ថែមជួរក្នុងតារាងនេះ។

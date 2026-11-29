@@ -2,6 +2,7 @@
 # CIDC: thin wrapper. The real launcher lives in KSV (single source of truth).
 # It starts CIDC API :8800 and CIDC UI :5190 together with the other services.
 # Usage: ./ai.sh [run|stop|restart|status|check|brand [--approve]|audit]
+# Port map of all services: see README.md (## Ports)
 #
 # API (read-only, Bearer token from ~/.cidc_env as CIDC_TOKEN):
 #   GET  /api/cidc/health             open, no token
