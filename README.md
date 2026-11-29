@@ -51,6 +51,13 @@ Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅ�
 | `POST /api/cidc/search` | ស្វែងរកក្នុង collection (មើល Search filters) |
 | `POST /api/cidc/scaffold` | ទាញ files របស់ template |
 | `GET /api/cidc/template-sources` | បញ្ជី template ដែលមានកូដ |
+| `GET /api/cidc/version` | កំណែ API |
+| `GET /api/cidc/statistics` | ស្ថិតិទិន្នន័យ |
+| `GET /api/cidc/modules` | បញ្ជី modules |
+| `GET /api/cidc/languages` | បញ្ជីភាសា |
+| `GET /api/cidc/file-formats` | បញ្ជី file formats |
+| `GET /api/cidc/templates` | បញ្ជី templates |
+| `POST /api/cidc/retrieve` | ទាញទិន្នន័យពី collection |
 
 ឆ្លងកាត់ KI gateway៖ `/gw/cidc/...` (ឧ. `/gw/cidc/health`) ដោយប្រើ header `x-ki-token`។
 
