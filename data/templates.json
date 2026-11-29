@@ -1500,7 +1500,7 @@
     },
     {
       "template_id": "api-php",
-      "name": "API (PHP built-in server)",
+      "name": "REST API: notes (PHP)",
       "category": "api",
       "languages": [
         "php"
@@ -1508,6 +1508,9 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "README.md",
+        "app.php",
         "index.php",
         "test.php"
       ],
@@ -1772,7 +1775,7 @@
     },
     {
       "template_id": "api-node-fastify",
-      "name": "REST API (Node.js + Fastify)",
+      "name": "REST API: notes (Node.js + Fastify)",
       "category": "api",
       "languages": [
         "javascript"
@@ -1780,13 +1783,17 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "README.md",
         "package.json",
         "server.js",
-        "server.test.js"
+        "server.test.js",
+        "store.js",
+        "store.test.js"
       ],
-      "run": "node server.js",
+      "run": "npm install && node server.js",
       "build": "npm install",
-      "test": "node --test",
+      "test": "npm install && node --test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1858,7 +1865,7 @@
     },
     {
       "template_id": "api-go-chi",
-      "name": "REST API (Go + chi)",
+      "name": "REST API: notes (Go + chi)",
       "category": "api",
       "languages": [
         "go"
@@ -1866,15 +1873,18 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "README.md",
         "go.mod",
-        "server.go",
         "main.go",
-        "server_test.go"
+        "server.go",
+        "server_test.go",
+        "store.go"
       ],
       "run": "go mod tidy && go run .",
       "build": "go mod tidy && go build -o app .",
       "test": "go mod tidy && go test ./...",
-      "verification_status": "verified",
+      "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
@@ -1942,7 +1952,7 @@
     },
     {
       "template_id": "db-redis-shell",
-      "name": "Redis basics (redis-cli script)",
+      "name": "Redis job queue (redis-cli)",
       "category": "database",
       "languages": [
         "bash"
@@ -1950,10 +1960,11 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "demo.sh",
+        "README.md",
+        "queue.sh",
         "test.sh"
       ],
-      "run": "bash demo.sh",
+      "run": "bash queue.sh len",
       "build": null,
       "test": "bash test.sh",
       "verification_status": "verified",
@@ -1962,7 +1973,7 @@
     },
     {
       "template_id": "db-redis-node",
-      "name": "Redis client (Node.js)",
+      "name": "Redis rate limiter and cache (Node.js)",
       "category": "database",
       "languages": [
         "javascript"
@@ -1970,13 +1981,16 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "package.json",
+        ".gitignore",
+        "README.md",
         "app.js",
-        "app.test.js"
+        "lib.js",
+        "lib.test.js",
+        "package.json"
       ],
-      "run": "node app.js",
+      "run": "npm install && node app.js",
       "build": "npm install",
-      "test": "node --test",
+      "test": "npm install && node --test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"

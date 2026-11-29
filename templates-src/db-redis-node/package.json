@@ -1,8 +1,13 @@
 {
-  "name": "app",
+  "name": "redis-patterns",
   "version": "0.1.0",
   "private": true,
-  "main": "app.js",
-  "scripts": { "start": "node app.js", "test": "node --test" },
+  "description": "Rate limiter and read-through cache on Redis (node-redis)",
+  "main": "lib.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
   "dependencies": { "redis": "^4.7.0" }
 }

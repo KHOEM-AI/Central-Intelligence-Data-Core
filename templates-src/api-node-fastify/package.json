@@ -1,8 +1,13 @@
 {
-  "name": "app",
+  "name": "notes-api",
   "version": "0.1.0",
   "private": true,
+  "description": "Small REST API (Fastify) with validation and tests",
   "main": "server.js",
-  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
   "dependencies": { "fastify": "^5.0.0" }
 }
