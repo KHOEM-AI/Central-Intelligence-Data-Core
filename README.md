@@ -83,6 +83,7 @@ Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅ�
 | 5175 | AI UI | ai-project/AI |
 | 5176 | MI-K 3D | MI-K-VISION-3D |
 | 5177 | VTH vault (`/VTH/`) | VTH/khoem-now |
+| 5178 | EI-T web (static calculator) | EI-T |
 | 5180 | CAI scan | CAI |
 | 5181 | CAI share | CAI |
 | 5190 | CIDC UI | Central-Intelligence-Data-Core |
