@@ -1,8 +1,13 @@
-app: main.cpp
-	c++ -std=c++17 -Wall -o app main.cpp
+CXX      ?= c++
+CXXFLAGS ?= -std=c++17 -Wall -Wextra -O2
+
+app: wcl.cpp
+	$(CXX) $(CXXFLAGS) -o app wcl.cpp
 
 test: app
-	./app
+	bash test.sh
 
 clean:
 	rm -f app
+
+.PHONY: test clean

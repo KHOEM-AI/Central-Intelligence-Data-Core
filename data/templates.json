@@ -1429,20 +1429,21 @@
     },
     {
       "template_id": "cli-c",
-      "name": "CLI tool (C)",
+      "name": "CLI tool: wcl (C)",
       "category": "cli",
       "languages": [
         "c"
       ],
-      "stack": [
-        "make"
-      ],
+      "stack": [],
       "scaffold": null,
       "files": [
-        "main.c",
-        "Makefile"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "test.sh",
+        "wcl.c"
       ],
-      "run": "make && ./app",
+      "run": "make && ./app README.md",
       "build": "make",
       "test": "make test",
       "verification_status": "verified",
@@ -1451,20 +1452,21 @@
     },
     {
       "template_id": "cli-cpp",
-      "name": "CLI tool (C++)",
+      "name": "CLI tool: wcl (C++)",
       "category": "cli",
       "languages": [
         "cpp"
       ],
-      "stack": [
-        "make"
-      ],
+      "stack": [],
       "scaffold": null,
       "files": [
-        "main.cpp",
-        "Makefile"
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "test.sh",
+        "wcl.cpp"
       ],
-      "run": "make && ./app",
+      "run": "make && ./app README.md",
       "build": "make",
       "test": "make test",
       "verification_status": "verified",
@@ -1615,7 +1617,7 @@
     },
     {
       "template_id": "cli-perl",
-      "name": "CLI tool (Perl)",
+      "name": "CLI tool: wcl (Perl)",
       "category": "cli",
       "languages": [
         "perl"
@@ -1623,12 +1625,13 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "main.pl",
-        "test.pl"
+        "README.md",
+        "test.sh",
+        "wcl.pl"
       ],
-      "run": "perl main.pl",
+      "run": "perl wcl.pl README.md",
       "build": null,
-      "test": "perl test.pl",
+      "test": "RUN=\"perl wcl.pl\" bash test.sh",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1775,7 +1778,7 @@
     },
     {
       "template_id": "db-sqlite-python-crud",
-      "name": "SQLite CRUD (Python)",
+      "name": "SQLite task list (Python)",
       "category": "database",
       "languages": [
         "python",
@@ -1784,11 +1787,13 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "README.md",
         "schema.sql",
-        "app.py",
-        "test_app.py"
+        "test_todo.py",
+        "todo.py"
       ],
-      "run": "python3 app.py",
+      "run": "python3 todo.py list",
       "build": null,
       "test": "python3 -m unittest -v",
       "verification_status": "verified",
