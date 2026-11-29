@@ -32,3 +32,32 @@ Token ទុកក្នុង `~/.cidc_env` (មិន push): `export CIDC_TOKE
 - `GET /api/cidc/template-sources` បញ្ជី template ដែលមានកូដ
 
 សូមមើល `docs/TEMPLATES.md`។
+
+<!-- ai-api-docs -->
+## ពាក្យបញ្ជា ai
+`ai.sh` ក្នុង repo នេះជា wrapper ស្តើង។ launcher ពិតនៅ `~/KSV/ai.sh` (ប្រភពតែមួយ)។
+
+- `./ai.sh run | stop | restart | status | check` ដូចពាក្យ `ai`
+- `./ai.sh status` បង្ហាញ CIDC API :8800 និង CIDC UI :5190
+- `./ai.sh check` តេស្ត CIDC health និង UI រួមជាមួយសេវាផ្សេងៗ
+- ប្រើ launcher ផ្សេង៖ `KSV_LAUNCHER=/path/to/ai.sh ./ai.sh status`
+
+## API
+Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅពី health ត្រូវការ `Authorization: Bearer $CIDC_TOKEN` (token ក្នុង `~/.cidc_env` មិន push)។
+
+| Route | មុខងារ |
+|---|---|
+| `GET /api/cidc/health` | ពិនិត្យស្ថានភាព (មិនត្រូវការ token) |
+| `POST /api/cidc/search` | ស្វែងរកក្នុង collection (មើល Search filters) |
+| `POST /api/cidc/scaffold` | ទាញ files របស់ template |
+| `GET /api/cidc/template-sources` | បញ្ជី template ដែលមានកូដ |
+
+ឆ្លងកាត់ KI gateway៖ `/gw/cidc/...` (ឧ. `/gw/cidc/health`) ដោយប្រើ header `x-ki-token`។
+
+ឧទាហរណ៍៖
+
+    source ~/.cidc_env
+    curl -s http://127.0.0.1:8800/api/cidc/health
+    curl -s -X POST http://127.0.0.1:8800/api/cidc/search \
+      -H "Authorization: Bearer $CIDC_TOKEN" -H "Content-Type: application/json" \
+      -d '{"collection":"languages","query":"python","limit":5}'
