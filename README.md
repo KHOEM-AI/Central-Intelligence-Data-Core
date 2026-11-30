@@ -50,7 +50,32 @@ Certificate #45 https://api2.sololearn.com/v2/certificates/CC-PKZFLGAF/image/png
 Certificate #46 https://api2.sololearn.com/v2/certificates/CC-BXKK8SSV/image/png?t=639225729535120880
 Certificate​ #47 https://api2.sololearn.com/v2/certificates/CC-L8HOE7QV/image/png?t=639227517866924285
 
+## វិញ្ញាបនបត្រ   Sololearn Learn AI⁠
 
+Certificate #1 https://api2.sololearn.com/v2/certificates/CC-XE2NCCOS/image/png?t=639128640620412910
+Certificate #2 https://api2.sololearn.com/v2/certificates/CC-2WA6T5OP/image/png?t=639128878454665520
+Certificate #3 https://api2.sololearn.com/v2/certificates/CC-UH3IDFBV/image/png?t=639129091230893450
+Certificate #4 https://api2.sololearn.com/v2/certificates/CC-HYTVRR3L/image/png?t=639129398817280440
+Certificate #5 https://api2.sololearn.com/v2/certificates/CC-X96HYFNZ/image/png?t=639133794186112300
+Certificate #6 https://api2.sololearn.com/v2/certificates/CC-Z3HSTTIM/image/png?t=639130143940270740
+Certificate #7 https://api2.sololearn.com/v2/certificates/CC-CWFGHTUH/image/png?t=639133720572463890
+Certificate #8 https://api2.sololearn.com/v2/certificates/CC-LSNWACSJ/image/png?t=639131461304257820
+Certificate #9 https://api2.sololearn.com/v2/certificates/CC-YNLDMTBX/image/png?t=639132344117173800
+Certificate #10 https://api2.sololearn.com/v2/certificates/CC-8YU78BQD/image/png?t=639132372756953970
+Certificate #11 https://api2.sololearn.com/v2/certificates/CC-HKXN70WI/image/png?t=639132403450505960
+Certificate #12 https://api2.sololearn.com/v2/certificates/CC-Z4FBVBHB/image/png?t=639132438185127310
+Certificate #13 https://api2.sololearn.com/v2/certificates/CC-O8RLTDHU/image/png?t=639132485355121790
+Certificate #14 https://api2.sololearn.com/v2/certificates/CC-JXYYNWM3/image/png?t=639132517092063730
+Certificate #15 https://api2.sololearn.com/v2/certificates/CC-UAWDOGD7/image/png?t=639132551108277950
+Certificate #16 https://api2.sololearn.com/v2/certificates/CC-RU0YW9AF/image/png?t=639132622582618440
+Certificate #17 https://api2.sololearn.com/v2/certificates/CC-6MMYUTDO/image/png?t=639133281167127080
+Certificate #18 https://api2.sololearn.com/v2/certificates/CC-ZCCL5WTO/image/png?t=639133319039254850
+Certificate #19 https://api2.sololearn.com/v2/certificates/CC-8ANKARHZ/image/png?t=639133353114898540
+Certificate #20 https://api2.sololearn.com/v2/certificates/CC-6YTRBFWG/image/png?t=639133771918688590
+Certificate #21 https://api2.sololearn.com/v2/certificates/CC-IPBPLVJY/image/png?t=639138668032846180
+Certificate #22 https://api2.sololearn.com/v2/certificates/CC-OSVHPH0W/image/png?t=639146158504658560
+Certificate #23 https://api2.sololearn.com/v2/certificates/CC-JYPRRMIU/image/png?t=639171253054913090
+Certificate #24 https://api2.sololearn.com/v2/certificates/CC-4LH8JFHT/image/png?t=639222496877388080
 
 # Central Intelligence Data Core (CIDC)
 KHOEM-AI | ស្នូលទិន្នន័យបញ្ញាកណ្ដាល
