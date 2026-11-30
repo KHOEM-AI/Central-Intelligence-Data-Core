@@ -1882,7 +1882,7 @@
         "store.go"
       ],
       "run": "go mod tidy && go run .",
-      "build": "go mod tidy && go build -o app .",
+      "build": "go mod tidy && go build -buildvcs=false -o app .",
       "test": "go mod tidy && go test ./...",
       "verification_status": "verified",
       "trust_level": "unrated",
