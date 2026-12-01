@@ -1,3 +1,4 @@
-# name url
-khoem-ai http://127.0.0.1:8787/api/health
-cidc http://127.0.0.1:8800/api/health
+# name url [bearer:ENV_VAR] [expect:CODE]
+khoem-ai http://127.0.0.1:8787/api/status
+cidc http://127.0.0.1:8800/api/cidc/health
+cidc-data http://127.0.0.1:8800/api/cidc/version bearer:CIDC_TOKEN

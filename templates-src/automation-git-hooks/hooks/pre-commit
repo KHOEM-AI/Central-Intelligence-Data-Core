@@ -1,12 +1,43 @@
 #!/usr/bin/env bash
-# Blocks .env/key files and private-key contents from being committed.
+# managed-by: khoem-secret-guard
+# Blocks commits that add secrets: sensitive file names, private keys, cloud and
+# token patterns. Bypass once with `git commit --no-verify`, or mark a line that
+# is a deliberate false positive with the word allow-secret.
 bad=0
-while IFS= read -r f; do
-  case "$f" in
-    .env|*/.env|*.pem|*.key) echo "blocked file: $f"; bad=1 ;;
+
+name_blocked() {
+  case "$(basename "$1")" in
+    .env.example) return 1 ;;
+    .env | .env.* | *.pem | *.key | *.p12 | id_rsa | id_ed25519) return 0 ;;
   esac
-  if git show ":$f" 2>/dev/null | grep -qE 'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY'; then
-    echo "private key content in: $f"; bad=1
+  return 1
+}
+
+PATTERNS=(
+  'AKIA[0-9A-Z]{16}'
+  '-----BEGIN (RSA |EC |DSA |OPENSSH |PGP )?PRIVATE KEY'
+  'gh[pousr]_[A-Za-z0-9]{36,}'
+  '(api[_-]?key|secret|token|passwd|password)[[:space:]]*[:=][[:space:]]*["'"'"'][A-Za-z0-9_/+=.-]{16,}["'"'"']'
+)
+
+while IFS= read -r f; do
+  if name_blocked "$f"; then
+    echo "blocked file name: $f" >&2
+    bad=1
+    continue
   fi
+  added="$(git diff --cached -U0 --no-color -- "$f" | grep '^+' | grep -v '^+++' | grep -v 'allow-secret' || true)"
+  [ -n "$added" ] || continue
+  for p in "${PATTERNS[@]}"; do
+    if printf '%s\n' "$added" | grep -qiE -- "$p"; then
+      echo "possible secret in $f (pattern: $p)" >&2
+      bad=1
+      break
+    fi
+  done
 done < <(git diff --cached --name-only --diff-filter=ACM)
-exit $bad
+
+if [ "$bad" -ne 0 ]; then
+  echo "commit blocked: remove the secret, mark the line with allow-secret, or use --no-verify." >&2
+fi
+exit "$bad"

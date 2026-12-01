@@ -1604,7 +1604,7 @@
     },
     {
       "template_id": "cli-elixir",
-      "name": "CLI tool (Elixir)",
+      "name": "CLI tool: wcl (Elixir)",
       "category": "cli",
       "languages": [
         "elixir"
@@ -1612,14 +1612,19 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "Makefile",
+        "README.md",
+        "lib/wcl.ex",
+        "lib/wcl/cli.ex",
         "mix.exs",
-        "lib/app.ex",
+        "test.sh",
         "test/test_helper.exs",
-        "test/app_test.exs"
+        "test/wcl_test.exs"
       ],
-      "run": "MIX_OS_CONCURRENCY_LOCK=0 mix run -e 'IO.puts(App.greet(\"KHOEM\"))'",
-      "build": "MIX_OS_CONCURRENCY_LOCK=0 mix compile",
-      "test": "MIX_OS_CONCURRENCY_LOCK=0 mix test",
+      "run": "make && ./wcl README.md",
+      "build": "make",
+      "test": "make test",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1824,7 +1829,7 @@
     },
     {
       "template_id": "lib-go-module",
-      "name": "Go library module",
+      "name": "Go library: textkit",
       "category": "library",
       "languages": [
         "go"
@@ -1832,20 +1837,23 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
+        "README.md",
+        "example_test.go",
         "go.mod",
-        "mylib.go",
-        "mylib_test.go"
+        "textkit.go",
+        "textkit_test.go"
       ],
       "run": null,
       "build": "go build ./...",
-      "test": "go test ./...",
+      "test": "go vet ./... && go test ./...",
       "verification_status": "verified",
       "trust_level": "unrated",
       "version": "0.1.0"
     },
     {
       "template_id": "lib-rust-crate",
-      "name": "Rust library crate",
+      "name": "Rust library: textkit",
       "category": "library",
       "languages": [
         "rust"
@@ -1853,7 +1861,9 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        ".gitignore",
         "Cargo.toml",
+        "README.md",
         "src/lib.rs"
       ],
       "run": null,
@@ -1890,7 +1900,7 @@
     },
     {
       "template_id": "automation-backup-tar",
-      "name": "Backup script with retention (tar)",
+      "name": "Backup and restore scripts (tar + SHA-256)",
       "category": "automation",
       "languages": [
         "bash"
@@ -1898,10 +1908,12 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        "README.md",
         "backup.sh",
+        "restore.sh",
         "test.sh"
       ],
-      "run": "bash backup.sh ~/my-src ~/backups",
+      "run": "bash backup.sh -k 5 ~/my-src ~/backups",
       "build": null,
       "test": "bash test.sh",
       "verification_status": "verified",
@@ -1910,7 +1922,7 @@
     },
     {
       "template_id": "automation-git-hooks",
-      "name": "Git pre-commit hook (block secrets)",
+      "name": "Git pre-commit hook: secret guard",
       "category": "automation",
       "languages": [
         "bash"
@@ -1918,8 +1930,9 @@
       "stack": [],
       "scaffold": null,
       "files": [
-        "install-hooks.sh",
+        "README.md",
         "hooks/pre-commit",
+        "install-hooks.sh",
         "test.sh"
       ],
       "run": "bash install-hooks.sh .",
@@ -1939,6 +1952,7 @@
       "stack": [],
       "scaffold": null,
       "files": [
+        "README.md",
         "check.sh",
         "targets.txt",
         "test.sh"

@@ -1,3 +1,3 @@
-module example.com/mylib
+module example.com/textkit
 
 go 1.21
