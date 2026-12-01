@@ -163,8 +163,10 @@ Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅ�
 | 5176 | MI-K 3D | MI-K-VISION-3D |
 | 5177 | VTH vault (`/VTH/`) | VTH/khoem-now |
 | 5178 | EI-T web (static calculator) | EI-T |
+| 5179 | KI UI (API Center dashboard) | KI/ui |
 | 5180 | CAI scan | CAI |
 | 5181 | CAI share | CAI |
+| 5182 | KEI web (Expo) | KEI/khoem-now |
 | 5190 | CIDC UI | Central-Intelligence-Data-Core |
 | 8088 | KHOEM-AI database (debug) | KSV |
 | 8787 | AI backend | ai-project/AI |
