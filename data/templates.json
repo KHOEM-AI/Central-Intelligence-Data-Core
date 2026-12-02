@@ -17,11 +17,12 @@
         "index.html",
         "style.css",
         "script.js",
-        "README.md"
+        "README.md",
+        "tests/"
       ],
       "run": "python3 -m http.server 8000",
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -146,11 +147,12 @@
         "app.py",
         "requirements.txt",
         "templates/index.html",
-        "static/style.css"
+        "static/style.css",
+        "tests/"
       ],
       "run": "flask --app app run",
       "build": null,
-      "test": "pytest",
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -623,11 +625,12 @@
       "scaffold": null,
       "files": [
         "main.py",
-        "requirements.txt"
+        "requirements.txt",
+        "tests/"
       ],
       "run": "python main.py",
       "build": null,
-      "test": "pytest",
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -943,11 +946,12 @@
       "scaffold": null,
       "files": [
         "main.py",
-        "boot.py"
+        "boot.py",
+        "tests/"
       ],
       "run": "mpremote run main.py",
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -966,11 +970,12 @@
       "files": [
         "main.py",
         "requirements.txt",
-        "systemd/app.service"
+        "systemd/app.service",
+        "tests/"
       ],
       "run": "python3 main.py",
       "build": null,
-      "test": "pytest",
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1057,11 +1062,12 @@
       "files": [
         "main.py",
         "requirements.txt",
-        "assets/"
+        "assets/",
+        "tests/"
       ],
       "run": "python main.py",
       "build": null,
-      "test": "pytest",
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1155,11 +1161,12 @@
       "files": [
         "migrations/V1__init.sql",
         "docker-compose.yml",
-        "README.md"
+        "README.md",
+        "tests/"
       ],
       "run": "docker compose up -d",
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1178,11 +1185,12 @@
       "files": [
         "schema.sql",
         "seed.sql",
-        "README.md"
+        "README.md",
+        "tests/"
       ],
       "run": "sqlite3 app.db < schema.sql",
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1225,11 +1233,12 @@
       ],
       "scaffold": null,
       "files": [
-        ".github/workflows/ci.yml"
+        ".github/workflows/ci.yml",
+        "tests/"
       ],
       "run": null,
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1312,11 +1321,12 @@
       "scaffold": null,
       "files": [
         "script.ps1",
-        "README.md"
+        "README.md",
+        "tests/"
       ],
       "run": "pwsh ./script.ps1",
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1333,11 +1343,12 @@
       "files": [
         "job.py",
         "requirements.txt",
-        "crontab.example"
+        "crontab.example",
+        "tests/"
       ],
       "run": "python job.py",
       "build": null,
-      "test": "pytest",
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
@@ -1379,11 +1390,12 @@
       ],
       "scaffold": null,
       "files": [
-        ".github/workflows/security.yml"
+        ".github/workflows/security.yml",
+        "tests/"
       ],
       "run": null,
       "build": null,
-      "test": null,
+      "test": "pytest -q",
       "verification_status": "draft",
       "trust_level": "unrated",
       "version": "0.1.0"
