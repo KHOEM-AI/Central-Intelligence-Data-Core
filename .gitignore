@@ -14,3 +14,5 @@ security/malware-scan/.scan.log
 security/file-integrity/roots.json.before-*
 state.json
 package-lock.json
+
+*.bak
