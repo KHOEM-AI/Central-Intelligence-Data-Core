@@ -170,6 +170,7 @@ Base: `http://127.0.0.1:8800` (read-only)។ route ផ្សេងក្រៅ�
 | 5190 | CIDC UI | Central-Intelligence-Data-Core |
 | 8088 | KHOEM-AI database (debug) | KSV |
 | 8787 | AI backend | ai-project/AI |
+| 8788 | MI-K creative | MI-K-VISION-3D |
 | 8790 | KHOEM_AI API | KHOEM_AI |
 | 8799 | IQ-AI media | IQ-AI |
 | 8800 | CIDC API | Central-Intelligence-Data-Core |
