@@ -6,3 +6,6 @@
     node security/file-integrity/integrity.mjs check   # ពិនិត្យការផ្លាស់ប្ដូរ
 
 គម្រោងដែលតាមដាន កំណត់ក្នុង `security/file-integrity/roots.json`. ហៅពី AI backend (:8787) តាម `/api/integrity`។
+
+## Link protection
+`node security/link-protection/check.mjs` audits how CAI protects its location-request links (CSP, no referrer, token hashing, redirector). `node security/link-protection/check.mjs --link "<url>"` checks one link. See `link-protection/README.md` and `/SECURITY.md`.
