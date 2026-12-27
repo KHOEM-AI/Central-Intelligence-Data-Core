@@ -89,6 +89,12 @@ try {
   const unknown = await fetch(base + "/rq/" + "a".repeat(32));
   check(unknown.status === 404, "an unknown link answers 404 and reveals nothing");
   check(unknown.headers.get("referrer-policy") === "no-referrer", "the unknown-link answer also sends no referrer", true);
+  const postC = (b) => fetch(base + made.j.path + "/consent", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) });
+  const SA = "a".repeat(32), SB = "b".repeat(32);
+  check((await postC({ lat: 11.5, lon: 104.9, acc: 10, sec: SA })).status === 200, "the visitor's Allow is accepted");
+  check((await postC({ lat: 1, lon: 1, acc: 10, sec: SB })).status === 403, "a second device with the same link cannot overwrite the location after consent");
+  check((await postC({ lat: 1, lon: 1, acc: 10 })).status === 403, "a send without the browser key is refused after consent");
+  check((await postC({ lat: 11.51, lon: 104.91, acc: 10, sec: SA })).status === 200, "the first browser keeps working");
   await api("/request/stop", { id: made.j.id }, session);
   const gone = await fetch(base + made.j.path);
   check(gone.status === 410, "a stopped link answers 410 (gone)");
