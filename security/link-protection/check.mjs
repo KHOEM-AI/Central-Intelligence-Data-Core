@@ -47,7 +47,9 @@ fs.mkdirSync(tmpBase, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(tmpBase, "cidc-link-"));
 let app = null;
 try {
-  const mod = await import(pathToFileURL(path.join(CAI, "share-server.mjs")).href);
+  const ssf = ["src/share-server.mjs", "share-server.mjs"].map((x) => path.join(CAI, x)).find((x) => fs.existsSync(x));
+  if (!ssf) throw new Error("share-server.mjs not found in " + CAI);
+  const mod = await import(pathToFileURL(ssf).href);
   const dbFile = path.join(tmp, "db.json"), pageFile = path.join(tmp, "page.html");
   fs.writeFileSync(pageFile, "<html><head></head><body>x</body></html>");
   app = mod.makeServer({ dbFile, pageFile, clientId: "cid", verify: async (c) => { if (c !== "owner") throw new Error("bad"); return { email: "owner@example.com", name: "Owner" }; } });
@@ -114,11 +116,13 @@ else {
   check(/name="referrer"\s+content="no-referrer"/.test(r), "r.html sends no referrer");
   check(!/<script[^>]*\ssrc=/i.test(r), "r.html loads no outside script");
   check(/location\.hash/.test(r) && !/location\.search/.test(r), "the token is read from the # part (GitHub never receives it)");
+  check(r.includes("crypto.subtle") && r.includes("importKey"), "r.html follows an address only after verifying its signature");
 }
 if (fs.existsSync(cf)) {
   try {
     const j = JSON.parse(fs.readFileSync(cf, "utf8"));
     check(j.url === "" || /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(String(j.url)), "current.json holds only an empty value or a trycloudflare.com address");
+    check(!j.url || !!j.sig, "current.json address carries a signature");
   } catch { bad("current.json is not valid JSON"); }
 }
 
